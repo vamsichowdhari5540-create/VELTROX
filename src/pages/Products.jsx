@@ -1,6 +1,6 @@
 import React, { useState, useEffect, useRef } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
-import { FiSearch, FiFilter, FiGrid, FiList } from 'react-icons/fi';
+import { FiSearch, FiGrid, FiList } from 'react-icons/fi';
 import { gsap } from 'gsap';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
 import ProductCard from '../components/ProductCard';
@@ -72,9 +72,7 @@ const Products = () => {
         <div className="max-w-7xl mx-auto flex flex-col lg:flex-row gap-4 items-start lg:items-center justify-between">
 
           {/* Search */}
-          <div
-            className="relative flex-1 max-w-md"
-          >
+          <div className="relative flex-1 max-w-md">
             <FiSearch
               className="absolute left-4 top-1/2 -translate-y-1/2"
               style={{ color: '#c9a84c' }}
@@ -148,9 +146,7 @@ const Products = () => {
                 onClick={() => setViewMode('grid')}
                 className="p-3"
                 style={{
-                  background: viewMode === 'grid'
-                    ? 'rgba(201,168,76,0.2)'
-                    : 'transparent',
+                  background: viewMode === 'grid' ? 'rgba(201,168,76,0.2)' : 'transparent',
                   color: viewMode === 'grid' ? '#c9a84c' : '#555555',
                 }}
               >
@@ -160,9 +156,7 @@ const Products = () => {
                 onClick={() => setViewMode('list')}
                 className="p-3"
                 style={{
-                  background: viewMode === 'list'
-                    ? 'rgba(201,168,76,0.2)'
-                    : 'transparent',
+                  background: viewMode === 'list' ? 'rgba(201,168,76,0.2)' : 'transparent',
                   color: viewMode === 'list' ? '#c9a84c' : '#555555',
                 }}
               >

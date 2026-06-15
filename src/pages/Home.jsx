@@ -27,6 +27,7 @@ const Home = () => {
 
   const [mousePos, setMousePos] = useState({ x: 0, y: 0 });
 
+  // eslint-disable-next-line react-hooks/exhaustive-deps
   useEffect(() => {
     const handleMouseMove = (e) => {
       cursorX.set(e.clientX);
@@ -156,7 +157,7 @@ const Home = () => {
           />
         </motion.div>
 
-        {/* Secondary Orb — opposite */}
+        {/* Secondary Orb */}
         <motion.div
           className="absolute rounded-full blur-[140px] pointer-events-none"
           animate={{
@@ -415,10 +416,7 @@ const Home = () => {
           </div>
 
           <div className="text-center mb-16 section-reveal" style={{ opacity: 0 }}>
-            <p
-              className="text-xs tracking-[6px] mb-4"
-              style={{ color: '#c9a84c', fontFamily: 'Syne, sans-serif' }}
-            >
+            <p className="text-xs tracking-[6px] mb-4" style={{ color: '#c9a84c', fontFamily: 'Syne, sans-serif' }}>
               WHY VELTROX
             </p>
             <h2
@@ -456,10 +454,7 @@ const Home = () => {
                 >
                   {f.title}
                 </h3>
-                <p
-                  className="text-sm leading-relaxed"
-                  style={{ color: '#a0a0a0', fontFamily: 'Syne, sans-serif' }}
-                >
+                <p className="text-sm leading-relaxed" style={{ color: '#a0a0a0', fontFamily: 'Syne, sans-serif' }}>
                   {f.desc}
                 </p>
               </motion.div>
@@ -473,10 +468,7 @@ const Home = () => {
         <div className="max-w-7xl mx-auto">
           <div className="flex flex-col md:flex-row justify-between items-start md:items-end mb-16">
             <div>
-              <p
-                className="text-xs tracking-[6px] mb-4"
-                style={{ color: '#c9a84c', fontFamily: 'Syne, sans-serif' }}
-              >
+              <p className="text-xs tracking-[6px] mb-4" style={{ color: '#c9a84c', fontFamily: 'Syne, sans-serif' }}>
                 HAND PICKED
               </p>
               <h2
@@ -493,10 +485,7 @@ const Home = () => {
                 style={{ color: '#c9a84c', fontFamily: 'Syne, sans-serif', fontSize: '14px' }}
               >
                 VIEW ALL
-                <motion.span
-                  animate={{ x: [0, 4, 0] }}
-                  transition={{ duration: 1.5, repeat: Infinity }}
-                >
+                <motion.span animate={{ x: [0, 4, 0] }} transition={{ duration: 1.5, repeat: Infinity }}>
                   <FiArrowRight size={18} />
                 </motion.span>
               </motion.button>
@@ -537,10 +526,7 @@ const Home = () => {
               <br />
               <span style={{ color: '#ffffff' }}>POWER UP?</span>
             </h2>
-            <p
-              className="text-lg mb-10"
-              style={{ color: '#a0a0a0', fontFamily: 'Syne, sans-serif' }}
-            >
+            <p className="text-lg mb-10" style={{ color: '#a0a0a0', fontFamily: 'Syne, sans-serif' }}>
               Join 50,000+ tech enthusiasts who trust VELTROX for their premium gadget needs.
             </p>
             <Link to="/products">
